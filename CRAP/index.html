@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نَسَق: مبادئ التصميم الأربعة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <header class="site-header wrap">
+    <a href="#top" class="brand">نَسَق</a>
+    <nav>
+      <a href="#principles">المبادئ</a>
+      <a href="#workshop">الورشة</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+
+    <section class="intro">
+      <div>
+        <h1>أربع قواعد تفرق بين تصميم مرتب وتصميم متلخبط</h1>
+        <p class="lead">التباين، والتكرار، والمحاذاة، والتقارب. اقرأ كل قاعدة في سطرين، وبعدين عطّلها بنفسك وشوف التصميم بيحصل له إيه.</p>
+        <a href="#workshop" class="btn btn-solid">ابدأ الورشة</a>
+      </div>
+
+      <figure class="hero-demo">
+        <div class="stage">
+          <div id="hero-card" class="course">
+            <div class="course-head">
+              <span class="course-tag">جديد</span>
+              <h3>دورة تصميم الواجهات</h3>
+              <p>تعلّم تصمم واجهات حقيقية، خطوة بخطوة.</p>
+            </div>
+            <div class="course-foot">
+              <span class="course-price">49$</span>
+              <span class="course-btn">اشترك الآن</span>
+            </div>
+          </div>
+        </div>
+        <figcaption>
+          <span id="hero-status">نفس الكارت، والقواعد متطبقة.</span>
+          <button type="button" id="hero-toggle" class="btn">شيل القواعد</button>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="principles" class="principles">
+      <h2>المبادئ</h2>
+      <ul>
+        <li>
+          <a href="#contrast-lab">
+            <span class="letter" lang="en">C</span>
+            <strong>التباين <small lang="en">Contrast</small></strong>
+            <span>المهم لازم يبان من أول نظرة: فرق واضح في اللون أو الحجم أو سُمك الخط.</span>
+          </a>
+        </li>
+        <li>
+          <a href="#repetition-lab">
+            <span class="letter" lang="en">R</span>
+            <strong>التكرار <small lang="en">Repetition</small></strong>
+            <span>نفس الألوان والخطوط وشكل الأزرار في كل مكان، عشان المستخدم يتعود عليها.</span>
+          </a>
+        </li>
+        <li>
+          <a href="#alignment-lab">
+            <span class="letter" lang="en">A</span>
+            <strong>المحاذاة <small lang="en">Alignment</small></strong>
+            <span>كل عنصر يقف على خط مشترك مع غيره. مفيش حاجة محطوطة بالصدفة.</span>
+          </a>
+        </li>
+        <li>
+          <a href="#proximity-lab">
+            <span class="letter" lang="en">P</span>
+            <strong>التقارب <small lang="en">Proximity</small></strong>
+            <span>الحاجات المرتبطة تقرب من بعض، وتبعد بمسافة واضحة عن غيرها.</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="workshop">
+      <h2>الورشة</h2>
+
+      <div class="scorebar" id="scorebar" data-state="good">
+        <output id="score">100%</output>
+        <div class="score-text">
+          <strong id="score-label">تصميم متوازن</strong>
+          <p id="score-caption">القواعد الأربعة كلها شغالة.</p>
+        </div>
+        <ul class="marks" aria-label="حالة كل قاعدة">
+          <li id="mark-c" title="التباين">C</li>
+          <li id="mark-r" title="التكرار">R</li>
+          <li id="mark-a" title="المحاذاة">A</li>
+          <li id="mark-p" title="التقارب">P</li>
+        </ul>
+        <div class="score-actions">
+          <button type="button" id="fix-all" class="btn">صلّح الكل</button>
+          <button type="button" id="break-all" class="btn">لخبط الكل</button>
+        </div>
+      </div>
+
+      <div class="labs">
+      <article id="contrast-lab" class="lab">
+        <div class="lab-side">
+          <h3>التباين</h3>
+          <p>اقفل اللون أو الحجم أو الوزن، ولاحظ إنك بقيت تدوّر على الزر.</p>
+          <div class="controls">
+            <button type="button" class="chip" data-contrast="color" aria-pressed="true">اللون</button>
+            <button type="button" class="chip" data-contrast="scale" aria-pressed="true">الحجم</button>
+            <button type="button" class="chip" data-contrast="weight" aria-pressed="true">الوزن</button>
+          </div>
+        </div>
+        <div class="stage">
+          <div id="offer" class="offer">
+            <span class="offer-tag">عرض خاص</span>
+            <h4>خصم على دورة الواجهات</h4>
+            <p>العرض متاح لحد آخر الأسبوع.</p>
+            <span class="offer-btn">ابدأ الآن</span>
+            <span class="offer-link">التفاصيل</span>
+          </div>
+        </div>
+      </article>
+
+      <article id="repetition-lab" class="lab">
+        <div class="lab-side">
+          <h3>التكرار</h3>
+          <p>التلات كروت دول من نفس العيلة. فك الهوية الموحدة وهتحس إن كل واحد جاي من موقع.</p>
+          <div class="controls">
+            <button type="button" id="rep-toggle" class="chip" aria-pressed="true">هوية موحدة</button>
+          </div>
+        </div>
+        <div class="stage">
+          <div id="kit" class="kit">
+            <div class="kit-card"><h4>الألوان</h4><p>أساسي ومساعد</p><span class="kit-btn">عرض</span></div>
+            <div class="kit-card"><h4>الخطوط</h4><p>عناوين ونصوص</p><span class="kit-btn">عرض</span></div>
+            <div class="kit-card"><h4>الأزرار</h4><p>شكل واحد</p><span class="kit-btn">عرض</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article id="alignment-lab" class="lab">
+        <div class="lab-side">
+          <h3>المحاذاة</h3>
+          <p>في الوضع المنتظم كل السطور بتبدأ من نفس الخط. شغّل الشبكة عشان تشوفه.</p>
+          <div class="controls">
+            <button type="button" id="align-toggle" class="chip" aria-pressed="true">محاذاة منتظمة</button>
+            <label class="check"><input type="checkbox" id="grid-toggle" checked> الشبكة</label>
+          </div>
+        </div>
+        <div class="stage">
+          <div id="profile" class="profile show-grid">
+            <div class="profile-head">
+              <span class="avatar">س</span>
+              <div>
+                <h4>سارة المنصور</h4>
+                <p>مصممة واجهات</p>
+              </div>
+            </div>
+            <p class="profile-bio">بتبني أنظمة تصميم بسيطة وواضحة.</p>
+            <div class="profile-actions">
+              <span>الأعمال</span>
+              <span>تواصل</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article id="proximity-lab" class="lab">
+        <div class="lab-side">
+          <h3>التقارب</h3>
+          <p>حرّك المسافات. المسافة جوه المجموعة لازم تكون أصغر بكتير من المسافة بين المجموعتين.</p>
+          <div class="sliders">
+            <label for="pad">الحشوة <output id="pad-value">18px</output></label>
+            <input type="range" id="pad" min="4" max="32" value="18">
+            <label for="group">داخل المجموعة <output id="group-value">4px</output></label>
+            <input type="range" id="group" min="0" max="24" value="4">
+            <label for="section">بين المجموعتين <output id="section-value">20px</output></label>
+            <input type="range" id="section" min="2" max="36" value="20">
+          </div>
+          <p id="tip" class="tip" data-state="good"></p>
+        </div>
+        <div class="stage">
+          <div id="post" class="post">
+            <div class="post-author">
+              <span class="avatar">أ</span>
+              <div class="post-stack">
+                <strong>أحمد الشافعي</strong>
+                <span>منذ ساعتين، في تجربة المستخدم</span>
+              </div>
+            </div>
+            <div class="post-body">
+              <h4>ليه المساحة الفاضية مهمة؟</h4>
+              <p>لأنها بتقول للعين إيه تبع إيه من غير ما تكتب ولا كلمة.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <span>نَسَق، مبادئ التصميم</span>
+    <a href="#top">ارجع لأول الصفحة</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
